@@ -40,6 +40,9 @@ const CATEGORY_MAP = {
     "Staff social event",
     "The provost at a staff fitness session"
   ],
+  "Physical facilities": [
+    "Physical facilities"
+  ],
   "Other": [
     "At the premise of our technical partner, CABOTA",
     "Staff at a drone development seminar, 2025",
