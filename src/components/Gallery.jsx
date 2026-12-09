@@ -4,6 +4,7 @@ import { createPortal } from 'react-dom';
 const CATEGORY_MAP = {
   "OBE Stakeholders Meetings": [
     "OBE Stakeholders meeting 2025",
+    "OBE stakeholders meeting",
     "College Wide OBE planning session",
     "Stakeholder's meeting with New Horizon"
   ],
@@ -29,7 +30,12 @@ const CATEGORY_MAP = {
     "Technical Drawing Tutorials",
     "Power and Control Students on Site Visit",
     "IEEE Student Society Staff Advisor",
-    "Students Interacting with External Examiners"
+    "Students Interacting with External Examiners",
+    "Student activities",
+    "ABUAD-Zhume collaboration training in China"
+  ],
+  "Laboratories": [
+    "Laboratories"
   ],
   "Conferences": [
     "ABUAD International Conference 2024",
