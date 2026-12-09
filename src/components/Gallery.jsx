@@ -31,7 +31,9 @@ const CATEGORY_MAP = {
     "Power and Control Students on Site Visit",
     "IEEE Student Society Staff Advisor",
     "Students Interacting with External Examiners",
-    "Student activities",
+    "Student activities"
+  ],
+  "ABUAD-Zhume collaboration training in China": [
     "ABUAD-Zhume collaboration training in China"
   ],
   "Laboratories": [
